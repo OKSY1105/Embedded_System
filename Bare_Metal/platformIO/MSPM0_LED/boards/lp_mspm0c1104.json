@@ -1,0 +1,19 @@
+{
+  "build": {
+    "cpu": "cortex-m0plus",
+    "f_cpu": "24000000L",
+    "mcu": "mspm0c1104"
+  },
+  "frameworks": [],
+  "name": "TI LP-MSPM0C1104 LaunchPad (bare-metal)",
+  "upload": {
+    "maximum_ram_size": 1024,
+    "maximum_size": 16384,
+    "protocol": "custom",
+    "protocols": [
+      "custom"
+    ]
+  },
+  "url": "https://www.ti.com/tool/LP-MSPM0C1104",
+  "vendor": "Texas Instruments"
+}
